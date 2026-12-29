@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm LEE
 
-<!--
-**leecommit/leecommit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI builder based in Korea, turning AI tools into real products and services. My work focuses on practical AI applications — from idea and prototype to project development and day-to-day operation.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **AI image & video generation** — workflows and tools for creating visual content with AI
+- **E-commerce automation** — automating repetitive store and operations work
+- **Agent workflows** — building agent-based processes that get real tasks done
+- **Project development** — designing and shipping AI applications and services in Korea
+
+I enjoy connecting new AI capabilities with concrete business needs, and iterating quickly based on real use.
+
+## Open source
+
+I also contribute to open source, including the KitionAI editors (sheet/doc/slide/sdk), with 41 merged PRs across those projects, plus issue triage and release testing. On the main Kition repository (979 stars) I'm the #3 contributor.
